@@ -1,0 +1,59 @@
+{
+  "sample_size": [
+    {
+      "relative_lift": 0.02,
+      "n_per_arm": 41923,
+      "total_n": 83846
+    },
+    {
+      "relative_lift": 0.05,
+      "n_per_arm": 6708,
+      "total_n": 13416
+    },
+    {
+      "relative_lift": 0.1,
+      "n_per_arm": 1676,
+      "total_n": 3352
+    },
+    {
+      "relative_lift": 0.2,
+      "n_per_arm": 418,
+      "total_n": 836
+    },
+    {
+      "relative_lift": 0.5,
+      "n_per_arm": 65,
+      "total_n": 130
+    }
+  ],
+  "mde_at_current_n": 0.028877562160997038,
+  "result": {
+    "p_control": 0.48353725256142444,
+    "p_treatment": 0.5512717402231828,
+    "absolute_lift": 0.06773448766175838,
+    "relative_lift": 0.14008121877466714,
+    "z": 13.554753060150206,
+    "p_value": 0.0,
+    "ci_low": 0.05796293273420773,
+    "ci_high": 0.07750604258930903
+  },
+  "peeking": {
+    "n_looks": 20,
+    "nominal_alpha": 0.05,
+    "fixed_horizon_fp_rate": 0.0465,
+    "peeking_fp_rate": 0.2385,
+    "inflation_factor": 5.129032258064516,
+    "sequential_fp_rate": 0.0755
+  },
+  "cuped": {
+    "theta": 0.036390283502891384,
+    "corr_pre_post": 0.136958094938293,
+    "effect_plain": 0.06773448766175838,
+    "se_plain": 0.0049854872079340045,
+    "effect_cuped": 0.06766173416333365,
+    "se_cuped": 0.0049392050808209405,
+    "se_reduction": 0.00928337094906384,
+    "predicted_reduction": 0.009423157836367713,
+    "traffic_saving": 0.018480560921949718
+  }
+}
